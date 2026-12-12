@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan with Kora</title>
+<meta name="description" content="Latihan soal matematika UTBK dan ulangan sekolah, lengkap dengan pembahasan langkah demi langkah.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐢</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><div><span class="brand">Latihan with Kora</span><a class="pill" id="pill" href="#free"></a></div></div>
+<div class="wrap">
+  <h1>Latihan soal matematika, lengkap dengan pembahasan.</h1>
+  <p class="lead">Soal yang sering muncul di UTBK dan ulangan sekolah. Pilih soal, jawab, lalu lihat pembahasannya langkah demi langkah.</p>
+
+  <section class="free" id="free" aria-labelledby="fc">
+    <h2 id="fc">Free class: bahas soal minggu ini</h2>
+    <p id="fcInfo"></p>
+    <div class="meter" role="img" aria-label="Kuota terisi"><i id="fcBar"></i></div>
+    <div class="row"><span id="fcLeft"></span><button class="cta" id="fcBtn" type="button">Join free class</button></div>
+  </section>
+
+  <div class="bar" id="topics" role="group" aria-label="Filter topik"></div>
+  <div class="tools">
+    <label>Level<select id="lvl"><option>Semua</option><option>UTBK</option><option>Ulangan</option></select></label>
+    <label>Urutan<select id="ord"><option value="new">Terbaru</option><option value="old">Terlama</option><option value="rand">Acak</option></select></label>
+  </div>
+  <div id="list"></div>
+</div>
+
+<div class="dock"><div><span id="dockTxt" aria-live="polite"></span><button class="cta" id="dockBtn" type="button">Mulai latihan</button></div></div>
+
+<dialog id="dq"><div class="sheet">
+  <div class="meta"><span id="qMeta"></span><button class="x" data-close aria-label="Tutup">×</button></div>
+  <h3 id="qText"></h3><div class="opts" id="qOpts"></div><div class="exp" id="qExp" hidden></div>
+  <div class="nav"><button class="ghost" id="prev" type="button">Sebelumnya</button><button class="ghost" id="next" type="button">Berikutnya</button></div>
+</div></dialog>
+
+<dialog id="dd"><div class="sheet">
+  <div class="meta"><span>Join free class</span><button class="x" data-close aria-label="Tutup">×</button></div>
+  <p id="ddInfo" style="margin:0 0 10px;font-weight:600"></p>
+  <ol class="steps"><li>Gabung channel WhatsApp untuk info dan link kelas.</li><li>Pasang pengingat di kalender kamu.</li></ol>
+  <div class="row"><a class="cta" id="ch" target="_blank" rel="noopener">Gabung channel</a><a class="ghost" id="cal" target="_blank" rel="noopener">Ingatkan saya</a></div>
+</div></dialog>
+
+<dialog id="dw"><div class="sheet">
+  <h2>Selamat datang! Baca dulu ya</h2>
+  <ol class="steps"><li>Pilih soal dari daftar, bisa difilter per topik dan level.</li><li>Jawab, lalu pembahasan langsung muncul.</li><li>Ambil kuota free class untuk bahas soal bareng.</li></ol>
+  <button class="cta" id="go" type="button">Mulai</button>
+</div></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
